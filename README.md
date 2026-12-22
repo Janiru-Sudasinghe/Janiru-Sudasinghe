@@ -5,7 +5,7 @@
   <img src="assets/hero-light.svg" alt="Janiru Sudasinghe, SOC analyst and cybersecurity undergraduate" width="100%">
 </picture>
 
-<a href="https://www.linkedin.com/in/janiru-sudasinghe-7182b7186/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a> <a href="mailto:janirusudasinghe@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-0D1B2E?style=for-the-badge&logo=gmail&logoColor=white"></a> <a href="https://www.credly.com/users/janiru-sudasinghe"><img alt="Credly" src="https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white"></a> <a href="https://apexadb.oracle.com/ords/ace/oapt/profile/Janiru01"><img alt="Oracle profile" src="https://img.shields.io/badge/Oracle%20profile-C74634?style=for-the-badge&logo=oracle&logoColor=white"></a>
+<a href="https://www.linkedin.com/in/janiru-sudasinghe-7182b7186/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a> <a href="mailto:janirusudasinghe@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-0D1B2E?style=for-the-badge&logo=gmail&logoColor=white"></a> <a href="https://www.credly.com/users/janiru-sudasinghe"><img alt="Credly" src="https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white"></a> <a href="https://apexadb.oracle.com/ords/ace/oapt/profile/Janiru01"><img alt="Oracle ACE" src="https://img.shields.io/badge/Oracle%20profile-C74634?style=for-the-badge&logo=oracle&logoColor=white"></a>
 
 **Open to SOC analyst, security engineering, network security and cloud security roles.**<br>
 Based in Sri Lanka, graduating in 2027.
