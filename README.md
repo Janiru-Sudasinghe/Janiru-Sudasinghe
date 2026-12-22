@@ -142,7 +142,7 @@ Outside the console I've served as Head Prefect and Volunteer Instructor, which 
 
 ### Fortinet
 
-<p><img src="Images/badges/f-fund.png" width="100" alt="Fortinet Certified Fundamentals" title="Fortinet Certified Fundamentals"> <img src="Images/badges/f-nse3.png" width="100" alt="NSE 3" title="NSE 3"> <img src="Images/badges/f-nse2.png" width="100" alt="NSE 2" title="NSE 2"> <img src="Images/badges/f-nse1.png" width="100" alt="NSE 1" title="NSE 1"> <img src="Images/badges/f-operator.png" width="100" alt="FortiGate 7.6 Operator" title="FortiGate 7.6 Operator"> <img src="Images/fortinet-certified-associate-cybersecurity.1.png" width="100" alt="FCA" title="FCA"></p>
+<p><img src="Images/badges/f-fund.png" width="100" alt="Fortinet Certified Fundamentals" title="Fortinet Certified Fundamentals"> <img src="Images/fortinet-certified-associate-cybersecurity.1.png" width="100" alt="FCA" title="FCA"></p>
 
 - Fortinet Certified Associate in Cybersecurity
 - Fortinet Certified Fundamentals in Cybersecurity
