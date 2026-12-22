@@ -202,7 +202,7 @@ Outside the console I've served as Head Prefect and Volunteer Instructor, which 
 
 ### Red Hat, IBM and more
 
-<p><img src="Images/badges/rh-ai.png" width="100" alt="Red Hat AI Foundations" title="Red Hat AI Foundations"> <img src="Images/badges/lfs101.png" width="100" alt="Linux Foundation LFS101" title="Linux Foundation LFS101"></p>
+<p><img src="Images/badges/rh-ai.png" width="100" alt="Red Hat AI Foundations" title="Red Hat AI Foundations"></p>
 
 <details>
 <summary>Courses and skill badges</summary>
