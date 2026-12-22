@@ -18,13 +18,7 @@ I'm a cybersecurity undergraduate and Cybersecurity Intern at **NCINGA**, where 
 
 Outside the console I've served as Head Prefect and Volunteer Instructor, which shows in how I handle handovers and coordinate a team.
 
-```mermaid
-flowchart LR
-  A[Logs] --> B[SIEM correlation] --> C[Alert triage] --> D[SOAR response] --> E[Harden]
-  F[Threat intelligence] --> B
-  G[Threat hunting] --> C
-  E -.-> A
-```
+<img src="assets/console.svg" width="100%" alt="Animated SOC workflow">
 
 ## Featured projects
 
@@ -50,44 +44,7 @@ flowchart LR
 
 ## Toolkit
 
-### Security Operations 
-<p>
-<img src="https://img.shields.io/badge/Google%20SecOps-4285F4?style=flat-square&logo=googlecloud&logoColor=white" />
-<img src="https://img.shields.io/badge/LogRhythm-00558C?style=flat-square" />
-<img src="https://img.shields.io/badge/Wazuh-3AB0FF?style=flat-square" />
-</p>
-
-### Network Security
-<p>
-<img src="https://img.shields.io/badge/Check%20Point-E4232E?style=flat-square" />
-<img src="https://img.shields.io/badge/FortiNet-EE3124?style=flat-square&logo=fortinet&logoColor=white" />
-<img src="https://img.shields.io/badge/Cisco-1BA0D7?style=flat-square&logo=cisco&logoColor=white" />
-<img src="https://img.shields.io/badge/Darktrace-000000?style=flat-square" />
-</p>
-
-### Cloud Security (Multi-Cloud)
-<p>
-<img src="https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" />
-<img src="https://img.shields.io/badge/Oracle%20Cloud%20(OCI)-F80000?style=flat-square&logo=oracle&logoColor=white" />
-<img src="https://img.shields.io/badge/Google%20Cloud%20(GCP)-4285F4?style=flat-square&logo=googlecloud&logoColor=white" />
-</p>
-
-
-### Cyber Threat Intelligence
-<p>
-<img src="https://img.shields.io/badge/MISP-002B5C?style=flat-square" />
-<img src="https://img.shields.io/badge/OpenCTI-001F3F?style=flat-square" />
-<img src="https://img.shields.io/badge/Recorded%20Future-D6262C?style=flat-square" />
-<img src="https://img.shields.io/badge/ThreatConnect-E31E24?style=flat-square" />
-<img src="https://img.shields.io/badge/AlienVault%20OTX-1B2A4A?style=flat-square" />
-<img src="https://img.shields.io/badge/VirusTotal-394EFF?style=flat-square&logo=virustotal&logoColor=white" />
-<img src="https://img.shields.io/badge/Shodan-EA1C25?style=flat-square" />
-<img src="https://img.shields.io/badge/Maltego-38598A?style=flat-square" />
-<img src="https://img.shields.io/badge/IntelligenceX-1A1A1A?style=flat-square" />
-<img src="https://img.shields.io/badge/Have%20I%20Been%20Pwned-1E1E2E?style=flat-square" />
-<img src="https://img.shields.io/badge/Dark%20Web%20Monitoring-2D0A31?style=flat-square" />
-<img src="https://img.shields.io/badge/Anomali-2E86C1?style=flat-square" />
-</p>
+<img src="assets/toolkit.svg" width="100%" alt="Security operations, network, cloud and threat intelligence tools">
 
 <details>
 <summary><b>Core competencies in detail</b></summary>
@@ -108,36 +65,152 @@ flowchart LR
 
 ## Certifications
 
-<div align="center">
+### Microsoft
 
-<img src="Images/az%20500.png" width="112" alt="Azure Security Engineer Associate (AZ-500)" title="Azure Security Engineer Associate (AZ-500)">
-<img src="Images/az%20700.png" width="112" alt="Azure Network Engineer Associate (AZ-700)" title="Azure Network Engineer Associate (AZ-700)">
-<img src="Images/azure-administrator-associate-az-104-300x300.png" width="112" alt="Azure Administrator Associate (AZ-104)" title="Azure Administrator Associate (AZ-104)">
-<img src="Images/ccna.png" width="112" alt="Cisco CCNA" title="Cisco CCNA">
-<img src="Images/fortinet-certified-associate-cybersecurity.1.png" width="112" alt="Fortinet Certified Associate, Cybersecurity" title="Fortinet Certified Associate, Cybersecurity">
-<img src="Images/iso-iec-27001-2022-lead-auditor.png" width="112" alt="ISO/IEC 27001:2022 Lead Auditor" title="ISO/IEC 27001:2022 Lead Auditor">
-<img src="Images/multicloud-network-associate.png" width="112" alt="Aviatrix Multi-Cloud Network Associate" title="Aviatrix Multi-Cloud Network Associate">
-<img src="Images/oci%20proo%20net.jpg" width="112" alt="OCI Networking Professional" title="OCI Networking Professional">
-<img src="Images/oci%20proo%20ai.jpg" width="112" alt="OCI Generative AI Professional" title="OCI Generative AI Professional">
-<img src="Images/ocii%20ai%20asso.jpeg" width="112" alt="OCI AI Foundations Associate" title="OCI AI Foundations Associate">
-<img src="Images/oci%20foun.jpeg" width="112" alt="OCI Foundations Associate" title="OCI Foundations Associate">
-<img src="Images/data%20platform%20assoc.jpg" width="112" alt="Oracle Data Platform Foundations Associate" title="Oracle Data Platform Foundations Associate">
-<img src="Images/Oracl%20NetSuite%20Certified%20BI%20and%20Reporting%20Specialist.png" width="112" alt="NetSuite BI and Reporting Specialist" title="NetSuite BI and Reporting Specialist">
+<p><img src="Images/az%20500.png" width="100" alt="AZ-500" title="AZ-500"> <img src="Images/az%20700.png" width="100" alt="AZ-700" title="AZ-700"> <img src="Images/azure-administrator-associate-az-104-300x300.png" width="100" alt="AZ-104" title="AZ-104"></p>
 
-</div>
+- Cybersecurity Architect Expert (SC-100)
+- DevOps Engineer Expert
+- Cloud and AI Security Engineer Associate
+- Security Operations Analyst Associate (SC-200)
+- Identity and Access Administrator Associate (SC-300)
+- Information Security Administrator Associate
+- Azure Security Engineer Associate (AZ-500)
+- Azure Network Engineer Associate (AZ-700)
+- Azure Administrator Associate (AZ-104)
+- GitHub Advanced Security
 
 <details>
-<summary><b>More certifications and training</b></summary>
+<summary>Courses and skill badges</summary>
 <br>
 
-| Certification | Credential Code | Issuing Body | Domain |
-|---|:---:|---|---|
-| Microsoft Certified: Cybersecurity Architect Expert | SC-100 | Microsoft | Security Architecture |
-| Microsoft Certified: Security Operations Analyst Associate | SC-200 | Microsoft | Security Operations |
-| Microsoft Certified: Identity and Access Administrator Associate | SC-300 | Microsoft | Identity & Access Management |
-| Red Hat System Administration II | RH134 | Red Hat | Linux Systems Administration |
-| Nutanix Certified Professional - Network & Security | NCP-N&S 7 | Nutanix | Hybrid Cloud Networking & Security |
-| Google Cloud Associate Cloud Engineer | - | Google Cloud | Cloud Engineering |
+- AI Skills Fest 2026
+
+</details>
+
+### Google Cloud
+
+- Professional Security Operations Engineer
+- Associate Cloud Engineer
+- Generative AI Leader
+
+<details>
+<summary>Courses and skill badges</summary>
+<br>
+
+- Build a Secure Google Cloud Network
+- Implement Cloud Security Fundamentals
+- Mitigate Threats and Vulnerabilities with Security Command Center
+- Manage Kubernetes
+- Develop Serverless Applications on Cloud Run
+- Engineer AI Agents with ADK
+- Implement Load Balancing on Compute Engine
+- Set Up an App Dev Environment
+
+</details>
+
+### Cisco
+
+<p><img src="Images/ccna.png" width="100" alt="CCNA" title="CCNA"></p>
+
+- Cisco Certified Network Associate (CCNA)
+
+<details>
+<summary>Courses and skill badges</summary>
+<br>
+
+- CCNA: Introduction to Networks
+- CCNA: Switching, Routing, and Wireless Essentials
+- CCNA: Enterprise Networking, Security, and Automation
+- Junior Cybersecurity Analyst Career Path
+- Ethical Hacker
+- Cyber Threat Management
+- Network Defense
+- Endpoint Security
+- Introduction to Cybersecurity
+- Networking Basics
+- Networking Devices and Initial Configuration
+- Network Addressing and Basic Troubleshooting
+- Computer Hardware Basics
+- Introduction to IoT
+- Introduction to Modern AI
+- Introduction to Data Science
+
+</details>
+
+### Fortinet
+
+<p><img src="Images/fortinet-certified-associate-cybersecurity.1.png" width="100" alt="FCA" title="FCA"></p>
+
+- Fortinet Certified Associate in Cybersecurity
+- Fortinet Certified Fundamentals in Cybersecurity
+
+<details>
+<summary>Courses and skill badges</summary>
+<br>
+
+- NSE 1, 2 and 3 Certified in Cybersecurity
+- FortiGate 7.6 Operator
+- Introduction to the Threat Landscape 3.0
+- Getting Started in Cybersecurity 3.0
+- Technical Introduction to Cybersecurity 2.0 and 3.0
+
+</details>
+
+### Oracle
+
+<p><img src="Images/oci%20proo%20net.jpg" width="100" alt="OCI Networking Professional" title="OCI Networking Professional"> <img src="Images/oci%20proo%20ai.jpg" width="100" alt="OCI Generative AI Professional" title="OCI Generative AI Professional"> <img src="Images/ocii%20ai%20asso.jpeg" width="100" alt="OCI AI Foundations" title="OCI AI Foundations"> <img src="Images/oci%20foun.jpeg" width="100" alt="OCI Foundations" title="OCI Foundations"> <img src="Images/data%20platform%20assoc.jpg" width="100" alt="Data Platform Foundations" title="Data Platform Foundations"> <img src="Images/Oracl%20NetSuite%20Certified%20BI%20and%20Reporting%20Specialist.png" width="100" alt="NetSuite" title="NetSuite"></p>
+
+- OCI 2025 Networking Professional
+- OCI 2025 Generative AI Professional
+- OCI 2025 AI Foundations Associate
+- OCI 2025 Foundations Associate
+- Data Platform 2025 Foundations Associate
+- NetSuite BI and Reporting Specialist
+
+### Nutanix, Aviatrix and Salesforce
+
+<p><img src="Images/multicloud-network-associate.png" width="100" alt="Aviatrix ACE" title="Aviatrix ACE"></p>
+
+- Nutanix Certified Professional, Network & Security 7
+- Aviatrix Multicloud Network Associate (ACE)
+- Salesforce Certified Agentforce Specialist
+
+### Governance and security bodies
+
+<p><img src="Images/iso-iec-27001-2022-lead-auditor.png" width="100" alt="ISO 27001 Lead Auditor" title="ISO 27001 Lead Auditor"></p>
+
+- ISO/IEC 27001:2022 Lead Auditor (Mastermind Assurance)
+- ISO/IEC 27001 Information Security Associate (SkillFront)
+- Certified Red Team Operations Management (Red Team Leaders)
+- Certified Cybersecurity Educator Professional (Red Team Leaders)
+- Six Sigma White Belt (Council for Six Sigma)
+
+<details>
+<summary>Courses and skill badges</summary>
+<br>
+
+- Certified in Cybersecurity course (ISC2)
+- Cybersecurity Fundamentals (APNIC)
+- A Practical Introduction to Cloud Computing (EC-Council)
+
+</details>
+
+### Red Hat, IBM and more
+
+<details>
+<summary>Courses and skill badges</summary>
+<br>
+
+- Red Hat System Administration I and II (RH124, RH134)
+- Red Hat AI Foundations Executive
+- LFS101: Introduction to Linux (The Linux Foundation)
+- Getting Started with Cybersecurity (IBM)
+- Artificial Intelligence Fundamentals (IBM)
+- Introduction to Generative AI (AWS Educate)
+- AIML Engineer, Stages 1 and 2 (SLIIT)
+- Python for Beginners (UOM)
+- Web Design for Beginners (UOM)
 
 </details>
 
