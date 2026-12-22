@@ -5,7 +5,7 @@
   <img src="assets/hero-light.svg" alt="Janiru Sudasinghe, SOC analyst and cybersecurity undergraduate" width="100%">
 </picture>
 
-<a href="https://www.linkedin.com/in/janiru-sudasinghe-7182b7186/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a> <a href="mailto:janirusudasinghe@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-0D1B2E?style=for-the-badge&logo=gmail&logoColor=white"></a> <a href="https://www.credly.com/users/janiru-sudasinghe"><img alt="Credly" src="https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white"></a>
+<a href="https://www.linkedin.com/in/janiru-sudasinghe-7182b7186/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a> <a href="mailto:janirusudasinghe@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-0D1B2E?style=for-the-badge&logo=gmail&logoColor=white"></a> <a href="https://www.credly.com/users/janiru-sudasinghe"><img alt="Credly" src="https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white"></a> <a href="https://apexadb.oracle.com/ords/ace/oapt/profile/Janiru01"><img alt="Oracle profile" src="https://img.shields.io/badge/Oracle%20profile-C74634?style=for-the-badge&logo=oracle&logoColor=white"></a>
 
 **Open to SOC analyst, security engineering, network security and cloud security roles.**<br>
 Based in Sri Lanka, graduating in 2027.
@@ -67,7 +67,7 @@ Outside the console I've served as Head Prefect and Volunteer Instructor, which 
 
 ### Microsoft
 
-<p><img src="Images/az%20500.png" width="100" alt="AZ-500" title="AZ-500"> <img src="Images/az%20700.png" width="100" alt="AZ-700" title="AZ-700"> <img src="Images/azure-administrator-associate-az-104-300x300.png" width="100" alt="AZ-104" title="AZ-104"></p>
+<p><img src="Images/badges/ms-sc100.png" width="100" alt="Cybersecurity Architect Expert" title="Cybersecurity Architect Expert"> <img src="Images/badges/ms-devops.png" width="100" alt="DevOps Engineer Expert" title="DevOps Engineer Expert"> <img src="Images/badges/ms-cloudai.png" width="100" alt="Cloud and AI Security Engineer Associate" title="Cloud and AI Security Engineer Associate"> <img src="Images/badges/ms-sc200.png" width="100" alt="Security Operations Analyst Associate" title="Security Operations Analyst Associate"> <img src="Images/badges/ms-sc300.png" width="100" alt="Identity and Access Administrator Associate" title="Identity and Access Administrator Associate"> <img src="Images/badges/ms-infosec.png" width="100" alt="Information Security Administrator Associate" title="Information Security Administrator Associate"> <img src="Images/badges/ms-az700.png" width="100" alt="Azure Network Engineer Associate" title="Azure Network Engineer Associate"> <img src="Images/badges/ms-github.png" width="100" alt="GitHub Advanced Security" title="GitHub Advanced Security"></p>
 
 - Cybersecurity Architect Expert (SC-100)
 - DevOps Engineer Expert
@@ -75,9 +75,7 @@ Outside the console I've served as Head Prefect and Volunteer Instructor, which 
 - Security Operations Analyst Associate (SC-200)
 - Identity and Access Administrator Associate (SC-300)
 - Information Security Administrator Associate
-- Azure Security Engineer Associate (AZ-500)
 - Azure Network Engineer Associate (AZ-700)
-- Azure Administrator Associate (AZ-104)
 - GitHub Advanced Security
 
 <details>
@@ -88,7 +86,11 @@ Outside the console I've served as Head Prefect and Volunteer Instructor, which 
 
 </details>
 
+<sub>Previously held: Azure Security Engineer Associate (expired November 2026) and Azure Administrator Associate (expired December 2026).</sub>
+
 ### Google Cloud
+
+<p><img src="Images/badges/g-secops.png" width="100" alt="Professional Security Operations Engineer" title="Professional Security Operations Engineer"> <img src="Images/badges/g-ace.png" width="100" alt="Associate Cloud Engineer" title="Associate Cloud Engineer"> <img src="Images/badges/g-genai.png" width="100" alt="Generative AI Leader" title="Generative AI Leader"></p>
 
 - Professional Security Operations Engineer
 - Associate Cloud Engineer
@@ -140,7 +142,7 @@ Outside the console I've served as Head Prefect and Volunteer Instructor, which 
 
 ### Fortinet
 
-<p><img src="Images/fortinet-certified-associate-cybersecurity.1.png" width="100" alt="FCA" title="FCA"></p>
+<p><img src="Images/badges/f-fund.png" width="100" alt="Fortinet Certified Fundamentals" title="Fortinet Certified Fundamentals"> <img src="Images/badges/f-nse3.png" width="100" alt="NSE 3" title="NSE 3"> <img src="Images/badges/f-nse2.png" width="100" alt="NSE 2" title="NSE 2"> <img src="Images/badges/f-nse1.png" width="100" alt="NSE 1" title="NSE 1"> <img src="Images/badges/f-operator.png" width="100" alt="FortiGate 7.6 Operator" title="FortiGate 7.6 Operator"> <img src="Images/fortinet-certified-associate-cybersecurity.1.png" width="100" alt="FCA" title="FCA"></p>
 
 - Fortinet Certified Associate in Cybersecurity
 - Fortinet Certified Fundamentals in Cybersecurity
@@ -161,6 +163,8 @@ Outside the console I've served as Head Prefect and Volunteer Instructor, which 
 
 <p><img src="Images/oci%20proo%20net.jpg" width="100" alt="OCI Networking Professional" title="OCI Networking Professional"> <img src="Images/oci%20proo%20ai.jpg" width="100" alt="OCI Generative AI Professional" title="OCI Generative AI Professional"> <img src="Images/ocii%20ai%20asso.jpeg" width="100" alt="OCI AI Foundations" title="OCI AI Foundations"> <img src="Images/oci%20foun.jpeg" width="100" alt="OCI Foundations" title="OCI Foundations"> <img src="Images/data%20platform%20assoc.jpg" width="100" alt="Data Platform Foundations" title="Data Platform Foundations"> <img src="Images/Oracl%20NetSuite%20Certified%20BI%20and%20Reporting%20Specialist.png" width="100" alt="NetSuite" title="NetSuite"></p>
 
+[Verify on my Oracle profile](https://apexadb.oracle.com/ords/ace/oapt/profile/Janiru01)
+
 - OCI 2025 Networking Professional
 - OCI 2025 Generative AI Professional
 - OCI 2025 AI Foundations Associate
@@ -170,7 +174,7 @@ Outside the console I've served as Head Prefect and Volunteer Instructor, which 
 
 ### Nutanix, Aviatrix and Salesforce
 
-<p><img src="Images/multicloud-network-associate.png" width="100" alt="Aviatrix ACE" title="Aviatrix ACE"></p>
+<p><img src="Images/badges/nutanix.png" width="100" alt="Nutanix Certified Professional" title="Nutanix Certified Professional"> <img src="Images/multicloud-network-associate.png" width="100" alt="Aviatrix ACE" title="Aviatrix ACE"></p>
 
 - Nutanix Certified Professional, Network & Security 7
 - Aviatrix Multicloud Network Associate (ACE)
@@ -197,6 +201,8 @@ Outside the console I've served as Head Prefect and Volunteer Instructor, which 
 </details>
 
 ### Red Hat, IBM and more
+
+<p><img src="Images/badges/rh-ai.png" width="100" alt="Red Hat AI Foundations" title="Red Hat AI Foundations"> <img src="Images/badges/lfs101.png" width="100" alt="Linux Foundation LFS101" title="Linux Foundation LFS101"></p>
 
 <details>
 <summary>Courses and skill badges</summary>
